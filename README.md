@@ -6,9 +6,7 @@
 
 This repository contains the decompiled sources of the latest version of the Doki Doki Literature Club (1.1.1) for using in Ren'Py Launcher *(e.g. making mods for DDLC)*
 
-Decompiled sources are provided only for personal use, file analysis in order to gain experience in creating games on Ren'Py and creating modifications for DDLC. Creating standalone projects using DDLC sources is prohibited by Team Salvato [*(See "Fan Games" section in Team Salvato IP Guidelines)*](http://teamsalvato.com/ip-guidelines/)
-
-**To view README in Russian, follow [this link](https://github.com/SecondThundeR/DokiDoki-RenPy/blob/your-reality/README_RU.md)**
+Decompiled sources are provided only for personal use, file analysis in order to gain experience in creating games on Ren'Py and creating modifications for DDLC. 
 
 ## How to use sources
 
@@ -45,10 +43,6 @@ To enable developer tools, go to the file `definitions.rpy` in the `game` folder
 4. After compilation, unzip the archive and open `game` folder
 5. Copy all files with the extension .rpa from your mod to DDLC files and accept all file changes
 6. Open the game and check the compatibility of your changes in the source
-
-## DDLC Mod Distribution Information
-
-According to [Team Salvato IP Guidelines](http://teamsalvato.com/ip-guidelines/), modifications should be distributed as files with the extension .rpa and contain files that are necessary for installing the modification *(In most cases, this is just a scripts.rpa file or other files (if you replaced the graphics/fonts/audio in the game)*. Any modifications must **NOT** be distributed as a complete or standalone game and should only be installed on the existing official DDLC game installed on the user's computer
 
 ## Screenshots
 
